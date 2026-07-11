@@ -10,7 +10,7 @@ This project demonstrates a complete machine learning workflow on the **Steel In
 
 **Dataset**: Real energy consumption data from a steel manufacturing plant (35,040 records, 15-minute intervals).
 
-**Submission Date**: Saturday, 11 July 2026
+
 
 ---
 
